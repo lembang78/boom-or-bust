@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BOOM OR BUST — Bank It or Bust</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23ff9f1c'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23111'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="/assets/index-BLf6zstp.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DnHlpomc.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" width="960" height="540"></canvas>
+
+      <!-- HUD -->
+      <div id="hud" class="hidden">
+        <div id="hud-top">
+          <div id="timer-wrap"><span id="timer">60</span><span class="hud-label">SEC</span></div>
+          <div id="score-wrap"><span class="hud-label">BANKED</span><span id="score">0</span></div>
+          <div id="pot-wrap"><span class="hud-label">POT</span><span id="pot">0</span><span id="mult">×1</span></div>
+        </div>
+        <div id="hud-bottom">
+          <div id="push-wrap" class="hidden"><span id="push-label" class="hud-label" aria-live="assertive" aria-atomic="true">PUSH!</span><div id="push-bar" role="progressbar" aria-label="Push time remaining" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div id="push-fill"></div></div><span id="push-num">2.2</span></div>
+          <button id="bank-btn">BANK (SPACE)</button>
+        </div>
+      </div>
+
+      <!-- Start menu -->
+      <div id="menu" class="overlay">
+        <h1>BOOM OR BUST</h1>
+        <p class="tagline">Click an orb. Watch it chain. Then decide: bank it — or push your luck.</p>
+        <div class="howto">
+          <p><b>CLICK</b> an orb to explode it — nearby orbs chain into the blast.</p>
+          <p>After every chain you hold a <b>POT</b>. <b>SPACE / BANK</b> secures it. <b>PUSH</b> by chaining again within 2.2 seconds and the multiplier grows — ×2, ×3, up to ×5.</p>
+          <p>But if the push timer runs out — or you click a <b class="dud">DUD</b> — the whole pot goes <b>BUST</b>.</p>
+          <p><b class="golden">GOLDEN</b> orbs are worth 100. <b class="big">BIG</b> orbs are worth 25. Normal orbs are worth 10.</p>
+          <p>60 seconds. Bank smart. Don't get greedy.</p>
+        </div>
+        <button id="start-btn">▶ START ROUND</button>
+        <div id="menu-top5" class="top5"></div>
+      </div>
+
+      <!-- End screen -->
+      <div id="end" class="overlay hidden">
+        <h1 id="end-title">TIME UP!</h1>
+        <p id="end-reason"></p>
+        <div id="end-breakdown"></div>
+        <div id="initials-row" class="hidden">
+          <label>TOP 5! Enter initials:</label>
+          <input id="initials" maxlength="3" value="ACE" />
+          <button id="save-score-btn">SAVE</button>
+        </div>
+        <div id="end-top5" class="top5"></div>
+        <button id="restart-btn">↻ PLAY AGAIN</button>
+      </div>
+    </div>
+  </body>
+</html>
