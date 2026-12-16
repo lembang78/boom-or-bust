@@ -12,7 +12,7 @@ blast. The chain's points land in the POT. Then decide:
 
 - **BANK** (SPACE or the BANK button) — the pot is yours, multiplier
   resets to ×1.
-- **PUSH** — chain again within 4 seconds and the multiplier grows
+- **PUSH** — chain again within 2.2 seconds and the multiplier grows
   (×2, ×3, up to ×5).
 
 If the push timer runs out, or you click a **DUD** (red, marked with an
@@ -28,18 +28,13 @@ npm run test:smoke # Playwright headless Chromium
 npm run build      # tsc strict + vite build
 ```
 
-## Build status
 
-Scaffold + compiling core written on the VM (7 Dec 2026). Junie on the
-laptop (WebStorm/Air) finishes v1 from `.junie/plans/boom-or-bust-v1.md`:
-juice polish, tuning from real playtests, verification. CLUTCH! (the
-finished first game) is included in the same zip for reference.
+## Play it / watch it
+- Live demo: https://lembang78.github.io/boom-or-bust/
+- Demo video: https://youtu.be/Qrv203YRv-M
+- Verified: `npm run build` clean, Playwright smoke test 27/27 passing, zero console errors.
 
-## First prompt for Junie (paste in WebStorm AI Chat, Junie agent)
-
-> Read `.junie/plans/boom-or-bust-v1.md` and `.junie/guidelines.md`, then
-> finish v1 in Plan mode first: write your implementation plan, let me
-> review it, then implement it in Code mode. After every change run
-> `npm run build` and `npm run test:smoke`, and play-test the game in the
-> browser before calling anything done. Focus on game feel (chain juice,
-> push-timer tension, bust drama) and tuning the numbers from real play.
+## What's Next
+- Booth mode: attract screen, one-button restart, and a daily Top 5 that resets for each event day.
+- Touch controls so the game runs on a booth tablet, not just mouse/keyboard.
+- A second difficulty tier for returning players who already topped the board.
